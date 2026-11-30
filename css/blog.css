@@ -12,12 +12,17 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 360px;
+  min-height: 280px;
   padding: 30px;
   border-radius: 18px;
   background: #fff;
   border: 1px solid #dfddd6;
   overflow: hidden;
+}
+
+.blog-featured {
+  min-height: 0;
+  margin-bottom: 18px;
 }
 
 .blog-card:before {
@@ -36,17 +41,9 @@
   background: linear-gradient(90deg, #c5f36d, #7867e7);
 }
 
-.blog-number {
-  position: absolute;
-  right: 24px;
-  top: 20px;
-  font: 800 50px/1 var(--display);
-  color: #09111f0d;
-}
-
 .blog-meta {
   position: relative;
-  margin: 20px 0 45px;
+  margin: 0 0 16px;
   color: #6655dd;
   font-size: 10px;
   font-weight: 700;
@@ -109,7 +106,8 @@
   }
 
   .blog-card {
-    min-height: 320px;
+    min-height: 0;
+    padding: 24px;
   }
 
   .blog-footer {

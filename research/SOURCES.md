@@ -32,6 +32,12 @@ The Scholar profile returned HTTP 429 during this follow-up. Existing metrics
 retain their **27 October 2026** snapshot date. CyberHull’s title, authors, and
 23 October v2 revision were rechecked against the arXiv record.
 
+## Scholar snapshot — 30 November 2026
+
+Google Scholar listed seven indexed articles, 10 citations, an h-index of 1,
+and an i10-index of 0. The homepage and publication archive show this
+verification date. [Google Scholar profile](https://scholar.google.com/citations?user=dwLadG8AAAAJ&hl=en&pagesize=100&sortby=pubdate)
+
 ## Future updates
 
 Recheck the Scholar profile before changing dated metrics. Update the archive, homepage, project summary, web résumé, citation registry, and BibTeX together. Keep preprint revisions distinct from new publications. Numerical results belong to their stated dataset and evaluation protocol; do not compare unrelated papers' accuracy as a common leaderboard.
