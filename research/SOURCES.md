@@ -2,7 +2,7 @@
 
 The public [Google Scholar profile](https://scholar.google.com/citations?user=dwLadG8AAAAJ&hl=en&pagesize=100&sortby=pubdate) was read on 27 October 2026. It listed seven articles, 10 citations, h-index 1, and i10-index 0 (all-time). Metrics on the website are a dated snapshot, not live data.
 
-The website archive contains **nine works**: the seven Scholar entries plus the existing 2020 dimensionality-reduction technical report and 2017 smart-street-light preprint. Keep these author-provided archive entries; absence from Scholar is not evidence of withdrawal. There are eight DOI-bearing records and eight research themes. Archive counts and Scholar article counts are intentionally distinct.
+The website archive contains **ten works** including [When Does Phishing Return?](https://arxiv.org/abs/2612.43024), a solo preprint by Sayan Mondal submitted 26 December 2026. The previous nine works comprise the seven Scholar entries plus the existing 2020 dimensionality-reduction technical report and 2017 smart-street-light preprint. Keep these author-provided archive entries; absence from Scholar is not evidence of withdrawal. Nine records have DOIs. Archive counts and Scholar article counts are intentionally distinct.
 
 ## New and expanded pages
 
